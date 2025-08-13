@@ -1,0 +1,32 @@
+<div class="filters">
+    FILTROS
+</div>
+
+<div class="products-list">
+  @for (item of products; track $index) {
+    <nz-card style="width:300px;">
+        <div class="img-card">
+            <img alt="example" [src]="item.image" [height]="150" [width]="150" />
+        </div>
+        <span style="font-weight: 600; font-size: 15px;">{{ item.name }}</span>
+        <ng-content>
+            <p nz-paragraph [nzEllipsis]="true" [nzEllipsisRows]="3" style="font-size: 14px;">
+                {{ item.description }}
+            </p>
+            <div>
+                <nz-rate [ngModel]="item.rating" nzAllowHalf></nz-rate>
+                <span style="margin-left: 8px;">{{ item.rating }}</span>
+                <span style="margin-left: 8px; font-size: 12px;">({{ item.reviews }} reviews)</span>
+            </div>
+        </ng-content>
+        <!-- <nz-divider></nz-divider> -->
+        <div class="btn-add">
+            <button nz-button nzType="primary" nzShape="circle">
+                <nz-icon nzType="plus" nzTheme="outline" />
+            </button>
+        </div>
+    </nz-card>
+    <ng-template #coverTemplate>
+    </ng-template>
+  }
+</div>

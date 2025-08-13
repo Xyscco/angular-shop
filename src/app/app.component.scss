@@ -1,0 +1,30 @@
+$color-white: white;
+
+nz-header {
+  padding: 0 20px;
+  height: 55px;
+  display: flex;
+  justify-content: space-between;
+  color: $color-white;
+  font-size: 24px;
+}
+
+nz-content {
+  height: calc(100vh - 105px);
+  background: lightgray;
+  padding: 15px;
+  overflow: auto;
+}
+
+nz-footer {
+  height: 20px;
+}
+
+.menu {
+  height: 150px;
+  position: relative;
+}
+
+nz-float-button-group {
+  position: absolute;
+}

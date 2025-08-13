@@ -1,0 +1,33 @@
+.filters {
+    background: white;
+    margin-bottom: 25px;
+    padding: 10px;
+}
+
+.products-list {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+nz-card {
+    width: 250px;
+    height: 375px;
+    margin-bottom: 15px;
+
+    .img-card {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 10px;
+
+        img {
+            border-radius: 50%;
+        }
+    }
+
+    .btn-add {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 8px;
+    }
+}

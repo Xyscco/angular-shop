@@ -1,0 +1,136 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Smartphone Galaxy Ultra Pro",
+      "description": "Smartphone premium com tela AMOLED 6.8, câmera tripla 108MP, 256GB de armazenamento e bateria de 5000mAh",
+      "rating": 4.7,
+      "reviews": 2847,
+      "value": 3299.99,
+      "value-off": 2899.99,
+      "type": "smartphone",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=1"
+    },
+    {
+      "id": "2",
+      "name": "Notebook Gamer RTX 4060",
+      "description": "Notebook gamer com processador Intel i7, placa de vídeo RTX 4060, 16GB RAM, SSD 512GB e tela 15.6 144Hz",
+      "rating": 4.5,
+      "reviews": 1523,
+      "value": 5499.99,
+      "value-off": 4999.99,
+      "type": "notebook",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=2"
+    },
+    {
+      "id": "3",
+      "name": "Fone de Ouvido Bluetooth Premium",
+      "description": "Fone wireless com cancelamento ativo de ruído, autonomia de 30h, driver de 40mm e microfone integrado",
+      "rating": 4.3,
+      "reviews": 892,
+      "value": 799.99,
+      "value-off": 799.99,
+      "type": "audio",
+      "isSale": false,
+      "image": "https://picsum.photos/300/300?random=3"
+    },
+    {
+      "id": "4",
+      "name": "Smart TV 55 4K OLED",
+      "description": "Smart TV OLED 55 polegadas com resolução 4K, HDR10+, sistema operacional Android TV e conectividade Wi-Fi",
+      "rating": 4.8,
+      "reviews": 3241,
+      "value": 4299.99,
+      "value-off": 3799.99,
+      "type": "tv",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=4"
+    },
+    {
+      "id": "5",
+      "name": "Console PlayStation 5",
+      "description": "Console de videogame de nova geração com SSD ultra-rápido, ray tracing, áudio 3D e controle DualSense",
+      "rating": 4.9,
+      "reviews": 5672,
+      "value": 4199.99,
+      "value-off": 4199.99,
+      "type": "console",
+      "isSale": false,
+      "image": "https://picsum.photos/300/300?random=5"
+    },
+    {
+      "id": "6",
+      "name": "Tablet 10 com Caneta Stylus",
+      "description": "Tablet com tela de 10 polegadas, processador octa-core, 128GB de armazenamento, caneta stylus incluída",
+      "rating": 4.2,
+      "reviews": 1876,
+      "value": 1899.99,
+      "value-off": 1599.99,
+      "type": "tablet",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=6"
+    },
+    {
+      "id": "7",
+      "name": "Smartwatch Fitness Pro",
+      "description": "Relógio inteligente com GPS, monitor cardíaco, resistência à água, mais de 100 modalidades esportivas",
+      "rating": 4.4,
+      "reviews": 2156,
+      "value": 1299.99,
+      "value-off": 999.99,
+      "type": "wearable",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=7"
+    },
+    {
+      "id": "8",
+      "name": "Câmera DSLR Profissional",
+      "description": "Câmera DSLR com sensor APS-C 24.2MP, gravação 4K, tela articulada e lente 18-55mm incluída",
+      "rating": 4.6,
+      "reviews": 743,
+      "value": 3799.99,
+      "value-off": 3799.99,
+      "type": "camera",
+      "isSale": false,
+      "image": "https://picsum.photos/300/300?random=8"
+    },
+    {
+      "id": "9",
+      "name": "Caixa de Som Bluetooth Portátil",
+      "description": "Caixa de som wireless com potência de 40W, resistente à água IPX7, autonomia de 12h e graves potentes",
+      "rating": 4.1,
+      "reviews": 1432,
+      "value": 599.99,
+      "value-off": 449.99,
+      "type": "audio",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=9"
+    },
+    {
+      "id": "10",
+      "name": "Monitor Gamer 27 165Hz",
+      "description": "Monitor gamer curvo 27 polegadas, resolução QHD, taxa de atualização 165Hz, tempo de resposta 1ms",
+      "rating": 4.5,
+      "reviews": 987,
+      "value": 2199.99,
+      "value-off": 1899.99,
+      "type": "monitor",
+      "isSale": true,
+      "image": "https://picsum.photos/300/300?random=10"
+    },
+    {
+      "id": "94d1",
+      "name": "Produto Teste",
+      "description": "Produto Teste",
+      "type": "smartphone",
+      "value": 50,
+      "value-off": 46,
+      "rating": 5,
+      "reviews": 23,
+      "image": "https://picsum.photos/300/300?random=607",
+      "isSale": true
+    }
+  ]
+}
